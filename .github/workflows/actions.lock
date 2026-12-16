@@ -8,6 +8,9 @@ workflows:
         - 'actions/setup-java@v4.9.1'
         - 'subosito/flutter-action@v2.23.0'
     '.github/workflows/publish.yml': []
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v4.4.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/cache@v5':
         ref: 'v5'
@@ -24,6 +27,11 @@ dependencies:
         commit: 'sha1-cf277c60eb25467037889841efdb72551f06f6c3'
         owner_id: 44036562
         repo_id: 196057608
+    'github/gh-actions-lock@verify/v0.5.1':
+        ref: 'verify/v0.5.1'
+        commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
+        owner_id: 9919
+        repo_id: 1217640442
     'subosito/flutter-action@v2.23.0':
         ref: 'v2.23.0'
         commit: 'sha1-1a449444c387b1966244ae4d4f8c696479add0b2'
